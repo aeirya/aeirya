@@ -8,7 +8,7 @@
  
 ### Project catalog
 
-[Browse my public repositories by domain →](CATALOG.md)
+[Browse my public repositories by domain →](CATALOG.md) · [Interactive gallery](https://aeirya.github.io/projects/catalog/)
 
 An automatically maintained index of research, language-learning tools, games, infrastructure and other development projects.
 
