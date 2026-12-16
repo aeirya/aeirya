@@ -52,8 +52,10 @@ def fetch_repositories(owner=OWNER):
     page = 1
     repos = []
     while True:
-        url = (f"https://api.github.com/users/{owner}/repos"
-               f"?type=owner&sort=full_name&direction=asc&per_page=100&page={page}")
+        endpoint = f"users/{owner}/repos" if owner == OWNER else f"orgs/{owner}/repos"
+        scope = "owner" if owner == OWNER else "public"
+        url = (f"https://api.github.com/{endpoint}"
+               f"?type={scope}&sort=full_name&direction=asc&per_page=100&page={page}")
         with urlopen(Request(url, headers=headers), timeout=30) as response:
             batch = json.load(response)
         if not isinstance(batch, list):
