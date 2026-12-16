@@ -2,15 +2,15 @@
 
 <!-- Initial public inventory; refreshed by scripts/repository_catalog.py. -->
 
-**Initial catalog preview.** The first successful workflow run replaces this snapshot with live GitHub metadata, including descriptions, languages, last push dates and separate fork listings. Fork status could not be verified for this initial snapshot.
+**Initial catalog preview.** The first successful workflow refresh adds live descriptions, languages, activity dates and fork classifications. Organization repositories are ecosystem work, not necessarily my individual contributions. Private repositories are excluded.
 
-**82 public repositories identified** (excluding this profile repository; connector inventory may be incomplete).
+**84 public repositories identified** across personal and selected organization accounts (excluding profile repositories).
 
 | Category | Repositories |
 | --- | ---: |
 | NLP & computational linguistics | 12 |
 | Language learning | 6 |
-| Publishing & infrastructure | 6 |
+| Publishing & infrastructure | 8 |
 | Games & interactive systems | 21 |
 | AI, ML & data | 6 |
 | Coursework & teaching | 12 |
@@ -42,7 +42,7 @@
 - [lexia](https://github.com/aeirya/lexia)
 - [unisono](https://github.com/aeirya/unisono)
 
-## Publishing & infrastructure (6)
+## Publishing & infrastructure (8)
 
 - [inlineHtmlGalley](https://github.com/aeirya/inlineHtmlGalley)
 - [nginx-certbot](https://github.com/aeirya/nginx-certbot)
@@ -50,6 +50,8 @@
 - [ojs-plugins](https://github.com/aeirya/ojs-plugins)
 - [pkp-containers](https://github.com/aeirya/pkp-containers)
 - [pubinfo-rag](https://github.com/aeirya/pubinfo-rag)
+- [ojs-inator/doiInSummary](https://github.com/ojs-inator/doiInSummary)
+- [ojs-inator/quick-submit-plugin](https://github.com/ojs-inator/quick-submit-plugin)
 
 ## Games & interactive systems (21)
 
