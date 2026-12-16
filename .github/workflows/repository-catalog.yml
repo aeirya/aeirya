@@ -4,21 +4,39 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '23 4 * * *'
+  pull_request:
+    paths:
+      - 'scripts/repository_catalog.py'
+      - 'tests/test_repository_catalog.py'
+      - '.github/workflows/repository-catalog.yml'
   push:
     branches: [master]
     paths:
       - 'scripts/repository_catalog.py'
+      - 'tests/test_repository_catalog.py'
       - '.github/workflows/repository-catalog.yml'
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: repository-catalog
+  group: repository-catalog-${{ github.event_name == 'pull_request' && github.ref || 'refresh' }}
   cancel-in-progress: false
 
 jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests
+
   refresh:
+    if: github.event_name != 'pull_request'
+    needs: test
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
