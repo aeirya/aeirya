@@ -36,6 +36,23 @@ class CatalogTests(unittest.TestCase):
         self.assertNotIn("internal-example", output)
         self.assertNotIn("different-owner", output)
 
+    def test_selected_organizations_and_export(self):
+        repos = [
+            repository("personal-tool", topics=["prototype"]),
+            repository("public-plugin", owner={"login": "ojs-inator"}),
+            repository("private-plugin", owner={"login": "ojs-inator"}, private=True, visibility="private"),
+            repository(".github", owner={"login": "ojs-inator"}),
+            repository("unselected", owner={"login": "someone-else"}),
+        ]
+        data = catalog.catalog_data(repos)
+        self.assertFalse(data["preview"])
+        self.assertEqual(len(data["repositories"]), 2)
+        by_name = {r["name"]: r for r in data["repositories"]}
+        self.assertEqual(by_name["personal-tool"]["maturity"], "Prototype")
+        self.assertEqual(by_name["public-plugin"]["category"], "Publishing & infrastructure")
+        self.assertEqual(by_name["public-plugin"]["url"], "https://github.com/ojs-inator/public-plugin")
+        self.assertNotIn("private-plugin", catalog.render(repos))
+
     def test_category_precedence(self):
         self.assertEqual(catalog.category(repository("gillex", topics=["gamedev"])),
                          "NLP & computational linguistics")
