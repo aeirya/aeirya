@@ -6,6 +6,12 @@
 - 📫 How to reach me: aeiryam@gmail.com
 - 👯 I’m looking to collaborate on using LLMs and developing tools for very low-resource languages like Gilaki
  
+### Project catalog
+
+[Browse my public repositories by domain →](CATALOG.md)
+
+An automatically maintained index of research, language-learning tools, games, infrastructure and other development projects.
+
 ### Selected Tools and Programming Languages
 <a><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="java" width="30" height="30"/></a>
 <a><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="cpp" width="30" height="30"/></a>
