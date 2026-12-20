@@ -134,7 +134,7 @@ Last push is repository-level activity, not necessarily my own contribution.
 
 | Repository | Description | Language | Last push |
 | --- | --- | --- | --- |
-| [aeirya.github.io](https://github.com/aeirya/aeirya.github.io) | Github Pages template for academic personal websites, forked from mmistakes/minimal-mistakes | HTML | 2026-12-16 |
+| [aeirya.github.io](https://github.com/aeirya/aeirya.github.io) | Github Pages template for academic personal websites, forked from mmistakes/minimal-mistakes | HTML | 2026-12-20 |
 | [ojs-inator/doiInSummary](https://github.com/ojs-inator/doiInSummary) | — | — | 2026-10-28 |
 | [ojs-inator/quick-submit-plugin](https://github.com/ojs-inator/quick-submit-plugin) | QuickSubmit plugin for OJS 3.4 and 3.5 | PHP | 2026-10-11 |
 | [inlineHtmlGalley](https://github.com/aeirya/inlineHtmlGalley) | Extend the PKP OJS htmlArticleGalley plugin to support inline display of the HTML Galley | — | 2026-08-08 |
