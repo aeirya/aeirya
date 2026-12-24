@@ -59,7 +59,7 @@ Last push is repository-level activity, not necessarily my own contribution.
 
 | Repository | Description | Language | Last push |
 | --- | --- | --- | --- |
-| [strategy-boardgame](https://github.com/aeirya/strategy-boardgame) | — | TypeScript | 2026-08-09 |
+| [strategy-boardgame](https://github.com/aeirya/strategy-boardgame) | — | TypeScript | 2026-12-24 |
 | [Tetris](https://github.com/aeirya/Tetris) | Nostalgia hit me | Java | 2025-05-31 |
 | [MiniShogi](https://github.com/aeirya/MiniShogi) | AP winter 2022 course mini project | Java | 2023-12-15 |
 | [AirHockey](https://github.com/aeirya/AirHockey) | Air hockey Java implementation using swing | Java | 2023-05-01 |
