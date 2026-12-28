@@ -40,8 +40,8 @@ Last push is repository-level activity, not necessarily my own contribution.
 
 | Repository | Description | Language | Last push |
 | --- | --- | --- | --- |
+| [unisono](https://github.com/aeirya/unisono) | — | Swift | 2026-12-27 |
 | [learn-writing-systems](https://github.com/aeirya/learn-writing-systems) | — | HTML | 2026-12-26 |
-| [unisono](https://github.com/aeirya/unisono) | — | Swift | 2026-11-05 |
 | [czech-verb-table](https://github.com/aeirya/czech-verb-table) | — | HTML | 2026-10-19 |
 | [esponyol-inator](https://github.com/aeirya/esponyol-inator) | — | JavaScript | 2026-09-05 |
 | [birds-eye-czech](https://github.com/aeirya/birds-eye-czech) | — | HTML | 2026-08-31 |
