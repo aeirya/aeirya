@@ -4,7 +4,7 @@
 
 An index of personal public repositories and selected public project ecosystems, organized by domain. Organization repositories are not necessarily my individual work. Forks and archived repositories are separated; private projects are never listed.
 
-**84 public repositories indexed** (excluding this profile repository).
+**85 public repositories indexed** (excluding this profile repository).
 
 | Category | Repositories |
 | --- | ---: |
@@ -15,7 +15,7 @@ An index of personal public repositories and selected public project ecosystems,
 | AI, ML & data | 6 |
 | Coursework & teaching | 11 |
 | Utilities, web & personal tools | 3 |
-| Other & uncategorized | 8 |
+| Other & uncategorized | 9 |
 | Archived repositories | 1 |
 | Forks & upstream explorations | 20 |
 
@@ -111,10 +111,11 @@ Last push is repository-level activity, not necessarily my own contribution.
 | [dotfiles](https://github.com/aeirya/dotfiles) | shell config | Shell | 2026-06-26 |
 | [hugo-portfolio-theme](https://github.com/aeirya/hugo-portfolio-theme) | — | SCSS | 2022-12-30 |
 
-## Other & uncategorized (8)
+## Other & uncategorized (9)
 
 | Repository | Description | Language | Last push |
 | --- | --- | --- | --- |
+| [who-first-game](https://github.com/aeirya/who-first-game) | — | HTML | 2026-12-29 |
 | [ten-days-in-istanbul](https://github.com/aeirya/ten-days-in-istanbul) | — | HTML | 2026-08-17 |
 | [code](https://github.com/aeirya/code) | Random scripts | Jupyter Notebook | 2024-01-17 |
 | [algorithms-playground](https://github.com/aeirya/algorithms-playground) | This is where I put my implementation of the algorithms I find interesting | Jupyter Notebook | 2024-01-08 |
@@ -134,7 +135,7 @@ Last push is repository-level activity, not necessarily my own contribution.
 
 | Repository | Description | Language | Last push |
 | --- | --- | --- | --- |
-| [aeirya.github.io](https://github.com/aeirya/aeirya.github.io) | Github Pages template for academic personal websites, forked from mmistakes/minimal-mistakes | HTML | 2026-12-25 |
+| [aeirya.github.io](https://github.com/aeirya/aeirya.github.io) | Github Pages template for academic personal websites, forked from mmistakes/minimal-mistakes | HTML | 2026-12-29 |
 | [ojs-inator/doiInSummary](https://github.com/ojs-inator/doiInSummary) | — | — | 2026-10-28 |
 | [ojs-inator/quick-submit-plugin](https://github.com/ojs-inator/quick-submit-plugin) | QuickSubmit plugin for OJS 3.4 and 3.5 | PHP | 2026-10-11 |
 | [inlineHtmlGalley](https://github.com/aeirya/inlineHtmlGalley) | Extend the PKP OJS htmlArticleGalley plugin to support inline display of the HTML Galley | — | 2026-08-08 |
